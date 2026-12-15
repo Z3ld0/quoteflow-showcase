@@ -1,7 +1,7 @@
 {
   "name": "quoteflow",
   "license": "MIT",
-  "author": "YC - Z3ld0",
+  "author": "Yedi Cojuc",
   "version": "0.1.0",
   "private": true,
   "packageManager": "pnpm@11.25.0",

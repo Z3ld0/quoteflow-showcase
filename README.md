@@ -6,7 +6,7 @@
 
 A quoting workspace for moving service requests from pipeline to proposal and approval.
 
-[See the dashboard](#what-it-does)
+[View the sample dashboard](public/portfolio/desktop.png)
 
 ![QuoteFlow | Sample workspace](public/portfolio/desktop.png)
 

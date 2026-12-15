@@ -6,7 +6,7 @@
 
 Un espacio para convertir solicitudes en propuestas, darles seguimiento y organizar sus aprobaciones.
 
-[Ver el panel](#qué-hace)
+[Ver el panel de muestra](public/portfolio/desktop.png)
 
 ![QuoteFlow | Vista con datos de ejemplo](public/portfolio/desktop.png)
 

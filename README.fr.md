@@ -6,7 +6,7 @@
 
 Un espace de travail pour transformer les demandes en soumissions et suivre les approbations.
 
-[Voir le tableau de bord](#fonctionnalités)
+[Voir le tableau de bord de démonstration](public/portfolio/desktop.png)
 
 ![QuoteFlow | Aperçu avec des données fictives](public/portfolio/desktop.png)
 

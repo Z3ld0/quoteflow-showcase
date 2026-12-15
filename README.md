@@ -27,6 +27,6 @@ Open http://127.0.0.1:3000 and choose **Try demo → Explore sample screens**. T
 
 ## Author
 
-QuoteFlow was designed, developed and is maintained by [YC - Z3ld0](https://www.ycojuc.dev/).
+QuoteFlow was designed, developed and is maintained by [Yedi Cojuc](https://www.ycojuc.dev/).
 
 © 2026 · [MIT License](LICENSE)

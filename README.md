@@ -1,24 +1,30 @@
 # QuoteFlow
 
-Quoting and proposal tracking for small service businesses.
+**English** · [Español](README.es.md) · [Français](README.fr.md)
 
-![QuoteFlow dashboard with fictional sample data](public/portfolio/desktop.png)
+**Quotes, proposals and follow-ups for small service businesses.**
+
+A quoting workspace for moving service requests from pipeline to proposal and approval.
+
+[See the dashboard](#what-it-does)
+
+![QuoteFlow | Sample workspace](public/portfolio/desktop.png)
 
 ## What it does
 
-- Turn service requests into opportunities and itemized quotes in CAD.
-- Keep proposal versions, approvals, and next steps in one place.
-- Export a proposal and review the customer-facing workflow before sending anything.
+- Turn requests into opportunities and itemized CAD quotes.
+- Track proposal versions, approvals and customer follow-ups.
+- Explore a read-only workspace with fictional data.
 
-## Try it locally
-
-With Node.js 24 and the pinned pnpm version:
+## Run locally
 
 ```bash
 corepack pnpm install --frozen-lockfile
 corepack pnpm dev
 ```
 
-Open http://127.0.0.1:3000 and choose **Try demo → Explore sample screens**. The read-only sample uses fictional data and needs no backend. The editable workflow requires a separately configured local Supabase instance; see [Operations](docs/OPERATIONS.md) and [Security](SECURITY.md). Real email delivery and payments are not included.
+Open http://127.0.0.1:3000 and choose **Try demo → Explore sample screens**. The sample uses fictional data and is read-only. The editable workflow requires local Supabase. See [Operations](docs/OPERATIONS.md) and [Security](SECURITY.md).
 
-Maintained by [Yediel Cojuc](https://www.ycojuc.dev/).
+## Author
+
+Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).

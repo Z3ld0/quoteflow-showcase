@@ -1,5 +1,6 @@
 {
   "name": "quoteflow",
+  "author": "YC - Z3ld0",
   "version": "0.1.0",
   "private": true,
   "packageManager": "pnpm@11.25.0",

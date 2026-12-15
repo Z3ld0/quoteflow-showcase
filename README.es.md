@@ -27,4 +27,6 @@ Abre http://127.0.0.1:3000 y elige **Probar demo → Explorar pantallas de muest
 
 ## Autor
 
-Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).
+QuoteFlow fue diseñado y desarrollado por [YC - Z3ld0](https://www.ycojuc.dev/), que también lo mantiene.
+
+© 2026 · [Licencia MIT](LICENSE)

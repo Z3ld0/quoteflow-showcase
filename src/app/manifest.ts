@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function manifest(): MetadataRoute.Manifest { return { id: "/", name: "QuoteFlow", short_name: "QuoteFlow", description: "Clear proposals. Better follow-through.", start_url: "/app/today", display: "standalone", background_color: "#f7f7f2", theme_color: "#164f50", lang: "en-CA", icons: [{ src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" }, { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" }] }; }

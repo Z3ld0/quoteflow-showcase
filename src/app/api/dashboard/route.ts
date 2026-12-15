@@ -1,0 +1,5 @@
+import { context } from '@/lib/server/supabase';
+import { databaseError,json,route } from '@/lib/server/http';
+import { z } from 'zod';
+const dashboardSchema=z.object({stats:z.object({open_pipeline_cents:z.number().int(),pending_quotes:z.number().int(),overdue_follow_ups:z.number().int(),unassigned_opportunities:z.number().int(),approved_this_month_cents:z.number().int(),open_opportunities:z.number().int().optional()}).loose(),opportunities:z.array(z.unknown()),quotes:z.array(z.unknown()),follow_ups:z.array(z.unknown())}).loose();
+export async function GET(){return route(async()=>{const ctx=await context();const {data:result,error}=await ctx.supabase.rpc('qf_dashboard',{p_organization_id:ctx.organization.id});if(error)databaseError(error);const data=dashboardSchema.parse(result);const stats=data.stats;return json({...data,pipeline_cents:stats.open_pipeline_cents,awaiting_quotes_count:stats.pending_quotes,overdue_follow_ups_count:stats.overdue_follow_ups,unassigned_count:stats.unassigned_opportunities,approved_cents:stats.approved_this_month_cents,opportunities_count:stats.open_opportunities??0});});}
